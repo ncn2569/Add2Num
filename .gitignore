@@ -1,0 +1,4 @@
+*.pdf
+compile_flags.txt
+*.exe
+*.o
